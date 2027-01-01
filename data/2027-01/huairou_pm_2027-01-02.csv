@@ -1,0 +1,2 @@
+﻿record_time,publish_time,aqi,pm25,pm10,o3,no2,so2,co,temperature,humidity,wind
+2027-01-02 01:24:33,2027-01-02 01:00:00,43,13,43,26.4,2.3,1.1,4.6,-1,31,6.6
